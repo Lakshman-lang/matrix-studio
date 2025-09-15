@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matrix Studio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #e0f7fa; /* Light blue background color */
+      color: #333;
+    }
+
+    /* Header with custom image */
+    header {
+      text-align: center;
+      padding: 0;
+      background: linear-gradient(135deg, #0d47a1, #1976d2, #42a5f5);
+      color: white;
+    }
+    header img {
+      width: 50%;
+      max-height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2em;
+      color: #222;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #1976d2;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .service-item {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .service-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .service-item div {
+      padding: 15px;
+    }
+    .service-item a, .service-item span {
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #1976d2;
+      text-decoration: none;
+      display: block;
+      margin-top: 10px;
+    }
+
+    /* Contact */
+    .contact {
+      background: linear-gradient(135deg, #42a5f5, #29b6f6, #4dd0e1);
+      color: white;
+      text-align: center;
+      border-radius: 12px;
+    }
+    .contact a {
+      color: #fff;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #0d47a1;
+      color: #fff;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with Custom Image -->
+  <header>
+    <img src="images/Black and Red Simple Photo Studio Logo_20250713_105408_0000 (1).png" alt="Matrix Studio Header Image">
+  </header>
+  
+
+  <!-- Introduction -->
+  <section class="intro">
+    <h2>Introduction</h2>
+    <p style="text-align:center; max-width: 800px; margin:auto;">
+      Matrix Studio helps businesses grow online with high-quality tailored content. 
+      We create engaging social media posts and ads that connect with your audience. 
+      Our team scripts, shoots, and delivers impactful videos for brand promotion. 
+      We focus on creativity and strategy to make your business stand out. 
+      Let’s bring your ideas to life and boost your online presence!
+    </p>
+  </section>
+
+  <!-- Our Services -->
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-item">
+        <img src="images/ad-film-shooting-services-500x500.webp" alt="Ad Film Making">
+        <div><a href="ad-film-making.html">Ad Film Making</a></div>
+      </div>
+
+      <div class="service-item">
+        <img src="images/photo-1534864652366-f46034a7f6cf.avif" alt="Fashion Photography">
+        <div><a href="fashion-photography.html">Fashion Photography</a></div>
+      </div>
+
+      <div class="service-item">
+        <img src="images/175-1754339_content-creator-social-media-marketing-hd-png-download.png" alt="Social Media Content">
+        <div><a href="social-media-content.html">Social Media Content Creation</a></div>
+
+      </div>
+
+      <div class="service-item">
+        <img src="images/d7905575239763.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Corporate Videos">
+        <div><a href="corporate-videos.html">Corporate Videos</a></div>
+      </div>
+      
+      <div class="service-item">
+        <img src="images/Product-Photography-Ideas-to-Help-You-Sell-More.jpg" alt="Product Photography">
+        <div><a href="product-photography.html">Product Photography & Videography</a></div>
+
+      </div>
+ 
+      <div class="service-item">
+        <img src="images/consulting.jpg" alt="Brand Strategy">
+        <div><span>Brand Strategy & Consulting</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:studio9matrix@gmail.com">studio9matrix@gmail.com</a></p>
+    <p>Phone: +91 9866223283</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Matrix Studio. All rights reserved.</p>
+  </footer>
+
+
+</body>
+</html>
